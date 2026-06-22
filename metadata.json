@@ -1,0 +1,8 @@
+{
+  "name": "Courrier Suivi",
+  "description": "Software for tracking mail and parcels with barcode support under GDPR compliance guidelines.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
